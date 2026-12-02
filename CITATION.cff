@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research project, please cite it as below."
+title: "Hybrid Consensus Framework for Edge-based Agriculture"
+authors:
+  - family-names: Aggarwal
+    given-names: Harsh
+year: 2026
+type: software
+abstract: >-
+  A research framework for edge-oriented plant disease diagnosis combining
+  vision-language alignment, dynamic prompting, and semantic consensus.
