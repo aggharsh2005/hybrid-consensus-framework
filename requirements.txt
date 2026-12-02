@@ -1,0 +1,11 @@
+# Research environment described in the HCF project paper
+# Pin exact versions after validating the implementation environment.
+torch
+torchvision
+transformers
+timm
+scikit-learn
+numpy
+pandas
+Pillow
+tensorboard
